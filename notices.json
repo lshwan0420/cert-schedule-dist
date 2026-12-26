@@ -1,0 +1,10 @@
+{
+ "day": "",
+ "certs": [
+  { "key": "aipot", "names": ["AI-POT"], "url": "https://license.kpc.or.kr/", "rounds": [] },
+  { "key": "adsp", "names": ["ADsP"], "url": "https://www.dataq.or.kr/www/accept/schedule.do", "rounds": [] },
+  { "key": "aice", "names": ["AICE Basic"], "url": "https://aice.study", "rounds": [] },
+  { "key": "aicegen", "names": ["AICE Generative"], "url": "https://aice.study", "rounds": [] },
+  { "key": "jcg", "names": ["정보처리기사"], "url": "https://www.q-net.or.kr/", "rounds": [] }
+ ]
+}
