@@ -16,6 +16,31 @@
   { "key": "adsp", "names": ["ADsP"], "url": "https://www.dataq.or.kr/www/accept/schedule.do", "rounds": [] },
   { "key": "aice", "names": ["AICE Basic"], "url": "https://aice.study", "rounds": [] },
   { "key": "aicegen", "names": ["AICE Generative"], "url": "https://aice.study", "rounds": [] },
-  { "key": "jcg", "names": ["정보처리기사"], "url": "https://www.q-net.or.kr/", "rounds": [] }
+  { "key": "jcg", "names": ["정보처리기사"], "url": "https://www.q-net.or.kr/", "rounds": [
+   { "id": "jcg-2027-1", "name": "2027년 제1회", "conf": "sure", "source": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752", "events": [
+    { "kind": "접수", "label": "필기", "start": "2027-01-18", "end": "2027-01-21", "time": "" },
+    { "kind": "시험", "label": "필기", "start": "2027-02-12", "end": "2027-03-02", "time": "" },
+    { "kind": "발표", "label": "필기", "start": "2027-03-10", "end": "", "time": "" },
+    { "kind": "접수", "label": "실기", "start": "2027-03-22", "end": "2027-03-25", "time": "" },
+    { "kind": "시험", "label": "실기", "start": "2027-04-18", "end": "", "time": "" },
+    { "kind": "발표", "label": "실기", "start": "2027-06-11", "end": "", "time": "" }
+   ] },
+   { "id": "jcg-2027-2", "name": "2027년 제2회", "conf": "sure", "source": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752", "events": [
+    { "kind": "접수", "label": "필기", "start": "2027-04-12", "end": "2027-04-15", "time": "" },
+    { "kind": "시험", "label": "필기", "start": "2027-05-07", "end": "2027-05-26", "time": "" },
+    { "kind": "발표", "label": "필기", "start": "2027-06-02", "end": "", "time": "" },
+    { "kind": "접수", "label": "실기", "start": "2027-06-15", "end": "2027-06-18", "time": "" },
+    { "kind": "시험", "label": "실기", "start": "2027-07-10", "end": "", "time": "" },
+    { "kind": "발표", "label": "실기", "start": "2027-09-10", "end": "", "time": "" }
+   ] },
+   { "id": "jcg-2027-3", "name": "2027년 제3회", "conf": "sure", "source": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752", "events": [
+    { "kind": "접수", "label": "필기", "start": "2027-07-20", "end": "2027-07-23", "time": "" },
+    { "kind": "시험", "label": "필기", "start": "2027-08-13", "end": "2027-09-01", "time": "" },
+    { "kind": "발표", "label": "필기", "start": "2027-09-08", "end": "", "time": "" },
+    { "kind": "접수", "label": "실기", "start": "2027-09-21", "end": "2027-09-24", "time": "" },
+    { "kind": "시험", "label": "실기", "start": "2027-11-06", "end": "", "time": "" },
+    { "kind": "발표", "label": "실기", "start": "2027-12-31", "end": "", "time": "" }
+   ] }
+  ] }
  ]
 }
