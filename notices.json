@@ -2,12 +2,15 @@
  "day": "2026-12-27",
  "certs": [
   { "key": "aipot", "names": ["AI-POT"], "url": "https://license.kpc.or.kr/", "rounds": [
-   { "id": "aipot-2027-1", "name": "2027년 제1회", "conf": "sure", "source": "https://license.kpc.or.kr/", "events": [
-    { "kind": "시험", "label": "", "start": "2027-01-09", "end": "", "time": "" }
+   { "id": "aipot-2027-1", "name": "2027년 제1회", "conf": "sure", "source": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2027", "events": [
+    { "kind": "접수", "label": "", "start": "2026-12-03", "end": "2026-12-09", "time": "" },
+    { "kind": "시험", "label": "", "start": "2027-01-09", "end": "", "time": "" },
+    { "kind": "발표", "label": "", "start": "2027-01-28", "end": "", "time": "" }
    ] },
-   { "id": "aipot-2027-2", "name": "2027년 제2회", "conf": "sure", "source": "https://license.kpc.or.kr/", "events": [
+   { "id": "aipot-2027-2", "name": "2027년 제2회", "conf": "sure", "source": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2027", "events": [
     { "kind": "접수", "label": "", "start": "2027-02-04", "end": "2027-02-10", "time": "" },
-    { "kind": "시험", "label": "", "start": "2027-03-13", "end": "", "time": "" }
+    { "kind": "시험", "label": "", "start": "2027-03-13", "end": "", "time": "" },
+    { "kind": "발표", "label": "", "start": "2027-04-01", "end": "", "time": "" }
    ] }
   ] },
   { "key": "adsp", "names": ["ADsP"], "url": "https://www.dataq.or.kr/www/accept/schedule.do", "rounds": [] },
